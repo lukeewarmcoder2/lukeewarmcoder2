@@ -22,7 +22,7 @@
 
 I build **computer vision pipelines, applied LLM tooling, and Python backend systems** with an emphasis on strict typing, testing, and practical end-to-end execution. Currently seeking **AI / Computer Vision / ML Engineering internships and roles**.
 
-> **Note:** Active account (migrated from [@lukeewarmcoder](https://github.com/lukeewarmcoder) after a 2FA lockout). Most projects are now mirrored here; the remaining two AI repos link to `@lukeewarmcoder` below until migration finishes.
+> **Note:** Active account (migrated from [@lukeewarmcoder](https://github.com/lukeewarmcoder) after a 2FA lockout). All core projects are now hosted here.
 
 ---
 
@@ -31,9 +31,9 @@ I build **computer vision pipelines, applied LLM tooling, and Python backend sys
 | Project | Highlights | Stack |
 | :--- | :--- | :--- |
 | **[BeatCut](https://github.com/lukeewarmcoder2/beatcut)** | Automated beat-synced video rough-cut engine combining `librosa` onset/beat analysis, `PySceneDetect` indexing (SQLite-cached), OpenCV motion-energy scoring, and optional **OpenCLIP** semantic text-to-clip filtering. Verified with `pytest`, `ruff`, and strict `mypy`. | Python, OpenCV, PyTorch, OpenCLIP, librosa, FFmpeg |
-| **[GPT-2 Fine-Tuner](https://github.com/lukeewarmcoder/gpt2-finetuner)** *(`@lukeewarmcoder`)* | CPU-friendly GPT-2 fine-tuning and text-generation pipeline supporting custom `.txt` corpora, configurable hyperparameters, LR scheduling, validation-loss checkpointing, and unit tests. | Python, PyTorch, HuggingFace |
+| **[GPT-2 Fine-Tuner](https://github.com/lukeewarmcoder2/gpt2-finetuner)** | CPU-friendly GPT-2 fine-tuning and text-generation pipeline supporting custom `.txt` corpora, configurable hyperparameters, LR scheduling, validation-loss checkpointing, and unit tests. | Python, PyTorch, HuggingFace |
 | **[Face Attendance System](https://github.com/lukeewarmcoder2/projects)** | Real-time LBPH face recognition attendance system with eye-blink liveness anti-spoofing, automated 20-sample registration, confidence scoring, TTS feedback, and dual CSV + SQLite storage. | Python, OpenCV, SQLite, CustomTkinter |
-| **[Jarvis AI Assistant](https://github.com/lukeewarmcoder/personal-assistant)** *(`@lukeewarmcoder`)* | Multi-provider LLM backend (Gemini 2.0 Flash + Claude Sonnet with failover) using native function calling across 15+ deterministic tools, per-user memory isolation, LRU caching, voice I/O, PBKDF2-SHA256 session auth, and sliding-window rate limiting. | Python, FastAPI, Gemini API, Claude API, SQLite |
+| **[Jarvis AI Assistant](https://github.com/lukeewarmcoder2/personal-assistant)** | Multi-provider LLM backend (Gemini 2.0 Flash + Claude Sonnet with failover) using native function calling across 15+ deterministic tools, per-user memory isolation, LRU caching, voice I/O, PBKDF2-SHA256 session auth, and sliding-window rate limiting. | Python, FastAPI, Gemini API, Claude API, SQLite |
 
 ### Systems & Full-Stack Engineering
 
