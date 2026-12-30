@@ -1,28 +1,40 @@
 <div align="center">
 
-<h1>Ayushman Dixit</h1>
-<p><strong>AI • Computer Vision • ML Engineering</strong></p>
-<p>B.Tech CSE @ IILM University, Greater Noida &nbsp;•&nbsp; Delhi NCR, India</p>
+<sub><b>PROFILE  ·  LUKEEWARMCODER2  ·  PROJECT CONSTELLATION</b></sub>
+
+<br/><br/>
+
+<a href="https://github.com/lukeewarmcoder2">
+  <img src="./assets/hero.svg" width="100%" alt="Ayushman Dixit (@lukeewarmcoder2) — 3D dot-matrix wordmark, halftone portrait, and live stats" />
+</a>
+
+<br/><br/>
+
+**AI, Computer Vision & ML Engineering** &nbsp;·&nbsp; B.Tech CSE @ IILM University, Greater Noida
+
+Building computer vision pipelines, applied LLM tooling, and Python backend systems in public.
 
 <p>
-  <a href="https://lukeewarmcoderportfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-lukeewarmcoderportfolio.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ayushman-dixit-a486512b6">
-    <img src="https://img.shields.io/badge/LinkedIn-Ayushman%20Dixit-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/lukeewarmcoder">
-    <img src="https://img.shields.io/badge/Earlier%20GitHub-@lukeewarmcoder-24292F?style=flat-square&logo=github&logoColor=white" alt="Earlier GitHub" />
-  </a>
+  <a href="https://lukeewarmcoderportfolio.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ayushman-dixit-a486512b6"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/lukeewarmcoder"><strong>Earlier GitHub (@lukeewarmcoder)</strong></a>
 </p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 </div>
 
----
+<p align="center">
+  <img src="./assets/signal-card.svg" width="100%" alt="Identity, with signal — focus stack, engineering standards, and live stats" />
+</p>
 
-I build **computer vision pipelines, applied LLM tooling, and Python backend systems** with an emphasis on strict typing, testing, and practical end-to-end execution. Currently seeking **AI / Computer Vision / ML Engineering internships and roles**.
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-> **Note:** Active account (migrated from [@lukeewarmcoder](https://github.com/lukeewarmcoder) after a 2FA lockout). All core projects are now hosted here.
+<p align="center">
+  <img src="./assets/constellation.svg" width="100%" alt="Project Constellation — map of original repositories across AI/CV/ML, Systems & Data, and Full-Stack & Web" />
+</p>
 
 ---
 
@@ -44,6 +56,7 @@ I build **computer vision pipelines, applied LLM tooling, and Python backend sys
 | **[AI Code Reviewer](https://github.com/lukeewarmcoder2/Ai-code-Reviewer)** | Full-stack SaaS MVP returning structured JSON feedback across bugs, complexity, security, and optimization (Beginner/Advanced modes) with Monaco Editor, NextAuth v5 OAuth, Stripe webhooks, and 141 automated test cases. | TypeScript, Next.js 14, Express, Claude API, Drizzle, Vitest |
 | **[Multiplayer Slot Machine](https://github.com/lukeewarmcoder2/multiplayer-slot-machine)** | Real-time multiplayer game with Node.js/Express backend, server-side `crypto.randomBytes` RNG, WebSocket live jackpot sync, deposit flow, and leaderboard. | JavaScript, Node.js, Express, WebSockets |
 | **[Budget Tracker](https://github.com/lukeewarmcoder2/monthly_budget_traker)** | Daily and monthly expense tracking web application built with Next.js and TypeScript. | TypeScript, Next.js, Tailwind CSS |
+| **[Portfolio](https://github.com/lukeewarmcoder2/portfolio)** | Source for [lukeewarmcoderportfolio.vercel.app](https://lukeewarmcoderportfolio.vercel.app), built with Next.js 14, Tailwind CSS, and Framer Motion. | JavaScript, Next.js 14, Framer Motion |
 
 ---
 
@@ -79,15 +92,9 @@ I build **computer vision pipelines, applied LLM tooling, and Python backend sys
 
 ---
 
-### Engineering Standards
-
-- **Static typing & linting:** strict `mypy` and `ruff` in Python (`BeatCut`, `MatchLab`), strict TypeScript (`MatchLab`).
-- **Automated testing:** `pytest` suites, `Vitest` / `Supertest` (141 tests on `AI Code Reviewer`), plus boot testing and RAM profiling scripts (`Coustom OS`).
-- **Security by default:** parameterized SQL, Argon2id / PBKDF2-SHA256 auth, sliding-window rate limiting, and `gitleaks` checks before publishing.
-
----
-
-### Currently
+### Currently & Open To
 
 - **Building:** semantic video retrieval and rough-cut automation in [BeatCut](https://github.com/lukeewarmcoder2/beatcut), plus PyQt6 desktop integration in [Coustom OS](https://github.com/lukeewarmcoder2/coustom-os).
-- **Open to:** AI, Computer Vision, and ML Engineering internships, research projects, and collaborations — reach out on [LinkedIn](https://www.linkedin.com/in/ayushman-dixit-a486512b6) or view my [portfolio](https://lukeewarmcoderportfolio.vercel.app).
+- **Seeking:** AI, Computer Vision, and ML Engineering internships, research projects, and collaborations — reach out on [LinkedIn](https://www.linkedin.com/in/ayushman-dixit-a486512b6) or view my [portfolio](https://lukeewarmcoderportfolio.vercel.app).
+
+<sub><i>Active account migrated from <a href="https://github.com/lukeewarmcoder">@lukeewarmcoder</a> after a 2FA lockout. All core projects are hosted here.</i></sub>
