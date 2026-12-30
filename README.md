@@ -22,7 +22,7 @@
 
 I build **computer vision pipelines, applied LLM tooling, and Python backend systems** with an emphasis on strict typing, testing, and practical end-to-end execution. Currently seeking **AI / Computer Vision / ML Engineering internships and roles**.
 
-> **Note:** I moved to this account from [@lukeewarmcoder](https://github.com/lukeewarmcoder) after a 2FA lockout. Active development lives here; selected earlier work remains public and linked below.
+> **Note:** Active account (migrated from [@lukeewarmcoder](https://github.com/lukeewarmcoder) after a 2FA lockout). Most projects are now mirrored here; the remaining two AI repos link to `@lukeewarmcoder` below until migration finishes.
 
 ---
 
@@ -32,7 +32,7 @@ I build **computer vision pipelines, applied LLM tooling, and Python backend sys
 | :--- | :--- | :--- |
 | **[BeatCut](https://github.com/lukeewarmcoder2/beatcut)** | Automated beat-synced video rough-cut engine combining `librosa` onset/beat analysis, `PySceneDetect` indexing (SQLite-cached), OpenCV motion-energy scoring, and optional **OpenCLIP** semantic text-to-clip filtering. Verified with `pytest`, `ruff`, and strict `mypy`. | Python, OpenCV, PyTorch, OpenCLIP, librosa, FFmpeg |
 | **[GPT-2 Fine-Tuner](https://github.com/lukeewarmcoder/gpt2-finetuner)** *(`@lukeewarmcoder`)* | CPU-friendly GPT-2 fine-tuning and text-generation pipeline supporting custom `.txt` corpora, configurable hyperparameters, LR scheduling, validation-loss checkpointing, and unit tests. | Python, PyTorch, HuggingFace |
-| **[Face Attendance System](https://github.com/lukeewarmcoder/projects)** *(`@lukeewarmcoder`)* | Real-time LBPH face recognition attendance system with eye-blink liveness anti-spoofing, automated 20-sample registration, confidence scoring, TTS feedback, and dual CSV + SQLite storage. | Python, OpenCV, SQLite, CustomTkinter |
+| **[Face Attendance System](https://github.com/lukeewarmcoder2/projects)** | Real-time LBPH face recognition attendance system with eye-blink liveness anti-spoofing, automated 20-sample registration, confidence scoring, TTS feedback, and dual CSV + SQLite storage. | Python, OpenCV, SQLite, CustomTkinter |
 | **[Jarvis AI Assistant](https://github.com/lukeewarmcoder/personal-assistant)** *(`@lukeewarmcoder`)* | Multi-provider LLM backend (Gemini 2.0 Flash + Claude Sonnet with failover) using native function calling across 15+ deterministic tools, per-user memory isolation, LRU caching, voice I/O, PBKDF2-SHA256 session auth, and sliding-window rate limiting. | Python, FastAPI, Gemini API, Claude API, SQLite |
 
 ### Systems & Full-Stack Engineering
@@ -41,7 +41,9 @@ I build **computer vision pipelines, applied LLM tooling, and Python backend sys
 | :--- | :--- | :--- |
 | **[MatchLab](https://github.com/lukeewarmcoder2/matchlab)** | Two-stage compatibility-matching platform: parameterized SQL hard filters followed by a pure vectorized NumPy directional scoring engine with dynamic weight renormalization and a 10k-candidate benchmark script. Includes Argon2id + rotating refresh-token auth, Redis Lua rate limiting, EXIF-stripping WebP uploads, and CI. | Python, FastAPI, NumPy, PostgreSQL, Redis, Next.js 14 |
 | **[Coustom OS](https://github.com/lukeewarmcoder2/coustom-os)** | Lightweight custom Debian-based Linux distro with a scripted `debootstrap` → chroot → `squashfs` → hybrid BIOS/UEFI GRUB `.iso` pipeline, Windows-style PyQt6 desktop components (taskbar, start menu, file manager, settings, notifications, tray), boot testing, and RAM profiling toward a `<500 MB` idle target. | Python, PyQt6, Shell, Debian, GRUB |
-| **[AI Code Reviewer](https://github.com/lukeewarmcoder/Ai-code-Reviewer)** *(`@lukeewarmcoder`)* | Full-stack SaaS MVP returning structured JSON feedback across bugs, complexity, security, and optimization (Beginner/Advanced modes) with Monaco Editor, NextAuth v5 OAuth, Stripe webhooks, and 141 automated test cases. | TypeScript, Next.js 14, Express, Claude API, Drizzle, Vitest |
+| **[AI Code Reviewer](https://github.com/lukeewarmcoder2/Ai-code-Reviewer)** | Full-stack SaaS MVP returning structured JSON feedback across bugs, complexity, security, and optimization (Beginner/Advanced modes) with Monaco Editor, NextAuth v5 OAuth, Stripe webhooks, and 141 automated test cases. | TypeScript, Next.js 14, Express, Claude API, Drizzle, Vitest |
+| **[Multiplayer Slot Machine](https://github.com/lukeewarmcoder2/multiplayer-slot-machine)** | Real-time multiplayer game with Node.js/Express backend, server-side `crypto.randomBytes` RNG, WebSocket live jackpot sync, deposit flow, and leaderboard. | JavaScript, Node.js, Express, WebSockets |
+| **[Budget Tracker](https://github.com/lukeewarmcoder2/monthly_budget_traker)** | Daily and monthly expense tracking web application built with Next.js and TypeScript. | TypeScript, Next.js, Tailwind CSS |
 
 ---
 
